@@ -36,7 +36,7 @@ The Home view is the starting point for the plugin. It provides direct access to
 
 **Break-mode's functionality works best when used with both - mobile and computer simultaneously.**
 **Its not advised for computer-only use**
-**It can therefore be deactivated in the plugins settings**
+**and can therefore be deactivated in the plugins settings**
 
 ### Journaling
 
