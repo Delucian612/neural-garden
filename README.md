@@ -106,7 +106,7 @@ MyNotes and MyLearning Markdown files receive a shared collapsible header.
 - Collapse automatically while writing to preserve editor space.
 - Return to the top of long notes with the animated up-arrow control.
 
-### Walkthroughs and Appearance
+### Walkthroughs and Appearance (Currently deactivated)
 
 - First-run walkthroughs introduce the main workflows.
 - Individual walkthrough sections can be replayed from Settings.
