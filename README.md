@@ -124,7 +124,7 @@ Most information is stored as Markdown, YAML frontmatter, canvas JSON, or Obsidi
 
 ## Getting Started
 
-1. Enable the plugin and complete the introductory walkthrough.
+1. Enable the plugin and complete the introductory walkthrough. (Currently deactivated)
 2. Open Neural Garden from the ribbon or the **Open Neural Garden Home** command.
 3. Add a task, create a journal entry, or open MyNotes/MyLearning.
 4. Use **Settings -> Neural Garden** to adjust colors, Break Mode, or replay a walkthrough.
