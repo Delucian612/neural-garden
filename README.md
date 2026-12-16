@@ -12,14 +12,13 @@ Neural Garden is not currently available in Obsidian's Community Plugins directo
 
 1. Download the latest Neural Garden release or repository ZIP.
 2. Extract the `neural-garden` plugin folder.
-3. Place it in `<vault>/.obsidian/plugins/`.
-4. Open **Settings -> Community plugins** in Obsidian.
-5. Refresh the installed plugin list and enable **Neural Garden**.
+3. Open **Settings -> Community plugins** in Obsidian
+4. Exit Restricted Mode (if not done already) and click the folder symbol to open the plugin folder.
+5. Place the extracted contents from step 2 into the plugin folder.
+6. Refresh the installed plugin list and enable **Neural Garden**.
 
-The installed folder must contain at least `manifest.json` and `main.js`.
-
-Neural Garden supports desktop and mobile Obsidian. 
-Some layouts and interactions may vary with screen size and platform or even with the theme you are using.
+Neural Garden supports desktop and partly mobile Obsidian. 
+Some layouts and interactions may vary with screen size, platform and the theme you are using.
 
 ## What Neural Garden Includes
 
@@ -30,10 +29,14 @@ The Home view is the starting point for the plugin. It provides direct access to
 - Create tasks with Light, Easy, Fair, Hard, or Heavy effort levels.
 - Track the day's total energy load visually.
 - Complete, edit, and remove tasks without leaving Home.
-- Enable Break Mode to lock the task list when the configured energy threshold is reached.
+- Enable Break Mode to lock the task list when the calculated energy threshold is reached.
 - Use the guided break timer before returning to unfinished work.
 - Promote tasks prepared in a Weekly Recap into the current task list.
 - Surface relevant support notes and support hints from the latest recap.
+
+**Break-mode's functionality works best when used with both - mobile and computer simultaneously.**
+**Its not advised for computer-only use**
+**It can therefore be deactivated in the plugins settings**
 
 ### Journaling
 
