@@ -4,6 +4,23 @@ Neural Garden is a local-first Obsidian plugin for journaling, energy-aware task
 
 No AI service is used. Neural Garden works with local notes, frontmatter, links, and deterministic calculations.
 
+## Installation
+
+Neural Garden is not currently available in Obsidian's Community Plugins directory.
+
+### Manual Installation
+
+1. Download the latest Neural Garden release or repository ZIP.
+2. Extract the `neural-garden` plugin folder.
+3. Place it in `<vault>/.obsidian/plugins/`.
+4. Open **Settings -> Community plugins** in Obsidian.
+5. Refresh the installed plugin list and enable **Neural Garden**.
+
+The installed folder must contain at least `manifest.json` and `main.js`.
+
+Neural Garden supports desktop and mobile Obsidian. 
+Some layouts and interactions may vary with screen size and platform or even with the theme you are using.
+
 ## What Neural Garden Includes
 
 ### Home and Task Manager
@@ -98,34 +115,12 @@ MyNotes and MyLearning Markdown files receive a shared collapsible header.
 
 ## Local Data and Privacy
 
-Neural Garden does not require an account, cloud backend, or AI provider. Plugin state and user content remain in the Obsidian vault.
+Neural Garden does not require an account and works from solely from your own ideas and local device.
 
-The plugin creates and maintains folders such as:
-
-```text
-Journal/
-Learning/
-Notes/
-Maintenance/
-```
+Folders and files needed are created automatically:
 
 Most information is stored as Markdown, YAML frontmatter, canvas JSON, or Obsidian links. Back up the vault normally before testing major updates or reorganizing generated folders.
 
-## Installation
-
-Neural Garden is not currently available in Obsidian's Community Plugins directory.
-
-### Manual Installation
-
-1. Download the latest Neural Garden release or repository ZIP.
-2. Extract the `neural-garden` plugin folder.
-3. Place it in `<vault>/.obsidian/plugins/`.
-4. Open **Settings -> Community plugins** in Obsidian.
-5. Refresh the installed plugin list and enable **Neural Garden**.
-
-The installed folder must contain at least `manifest.json` and `main.js`.
-
-Neural Garden supports desktop and mobile Obsidian. Some layouts and interactions may vary with screen size and platform.
 
 ## Getting Started
 
